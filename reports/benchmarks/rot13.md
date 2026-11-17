@@ -7,7 +7,18 @@ A change of less than **15.0%** is considered insignificant.
 
 | Date | Performance | Change | Mypy commit |
 | --- | :---: | :---: | --- |
-| **2026-11-15** | **4.72x** |  | [4ceccf0ebf50](https://github.com/python/mypy/commit/4ceccf0ebf5011dc77086f7a04a65632cdb0bfa9) |
+| **2026-11-16** | **4.72x** |  | [c2a762edac07](https://github.com/python/mypy/commit/c2a762edac076b2a97aea657fc4e9e99a28ed7fc) |
+| 2026-11-16 | 4.71x |  | [809ffcc2077b](https://github.com/python/mypy/commit/809ffcc2077b4dc2207290452cddb4ffc4bc4449) |
+| 2026-11-16 | 4.71x |  | [3e61c1a1fd63](https://github.com/python/mypy/commit/3e61c1a1fd633cb738c1c1a81b29680f5af33af1) |
+| 2026-11-16 | 4.71x |  | [be5731d8538f](https://github.com/python/mypy/commit/be5731d8538f7bf87e8e6ac57f5c73671eb037bf) |
+| 2026-11-16 | 4.71x |  | [d1bad9f73f82](https://github.com/python/mypy/commit/d1bad9f73f82d3a81fd5226a5c8f3d643885f184) |
+| 2026-11-16 | 4.71x |  | [d16ded7e1c76](https://github.com/python/mypy/commit/d16ded7e1c76b7bd0f4c4662a5d26c9d6f7c3285) |
+| 2026-11-16 | 4.71x |  | [57b4b4d28319](https://github.com/python/mypy/commit/57b4b4d2831977e32b2cf665c63a8642c40ab2af) |
+| 2026-11-16 | 4.72x |  | [69fd220d9efc](https://github.com/python/mypy/commit/69fd220d9efced787f509a389012e74cb02e2f16) |
+| 2026-11-16 | 4.71x |  | [17f7a85d929a](https://github.com/python/mypy/commit/17f7a85d929ade9bc7980915dd2085ddb3b99534) |
+| 2026-11-16 | 4.72x |  | [7100f3e43977](https://github.com/python/mypy/commit/7100f3e4397715b55603d75baabacf3ed893c07b) |
+| 2026-11-16 | 4.72x |  | [dbe8bc007a2c](https://github.com/python/mypy/commit/dbe8bc007a2c967d9e64f247f01d58d3843d1049) |
+| 2026-11-15 | 4.72x |  | [4ceccf0ebf50](https://github.com/python/mypy/commit/4ceccf0ebf5011dc77086f7a04a65632cdb0bfa9) |
 | 2026-11-14 | 4.71x |  | [283eb21c5289](https://github.com/python/mypy/commit/283eb21c52894b6c0c318dc50838023ac18cead5) |
 | 2026-11-13 | 4.70x |  | [09520295d559](https://github.com/python/mypy/commit/09520295d5591cc18799f4556c9465af76e8e886) |
 | 2026-11-13 | 4.71x |  | [c76426e811c0](https://github.com/python/mypy/commit/c76426e811c0f95c227266acec0bcf5ba1e9b44b) |
