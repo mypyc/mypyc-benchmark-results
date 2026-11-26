@@ -25,19 +25,19 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [int_to_float](benchmarks/int_to_float.md) | 12.31x |  |
 | [alloc_long_lived_linked](benchmarks/alloc_long_lived_linked.md) | 11.47x |  |
 | [tuple_from_iterable](benchmarks/tuple_from_iterable.md) | 11.20x |  |
-| [sieve](benchmarks/sieve.md) | 9.02x | -33.7% |
+| [sieve](benchmarks/sieve.md) | 9.02x | -33.9% |
 | [min_max_pair](benchmarks/min_max_pair.md) | 8.24x |  |
 | [enums](benchmarks/enums.md) | 7.59x |  |
 | [ord_builtin](benchmarks/ord_builtin.md) | 7.33x |  |
 | [nested_func_escape](benchmarks/nested_func_escape.md) | 6.69x |  |
 | [list_for_reversed](benchmarks/list_for_reversed.md) | 6.56x |  |
-| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.25x | +20.4% |
-| [generators](benchmarks/generators.md) | 6.11x | +17.8% |
+| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.25x | +20.2% |
+| [generators](benchmarks/generators.md) | 6.11x | +17.5% |
 | [multiple_assignment](benchmarks/multiple_assignment.md) | 6.06x |  |
 | [alloc_long_lived_simple](benchmarks/alloc_long_lived_simple.md) | 5.87x |  |
 | [unpack_namedtuple](benchmarks/unpack_namedtuple.md) | 5.83x |  |
 | [get_namedtuple_item](benchmarks/get_namedtuple_item.md) | 5.73x |  |
-| [bytes_searching](benchmarks/bytes_searching.md) | 5.53x | +390.2% |
+| [bytes_searching](benchmarks/bytes_searching.md) | 5.53x | +390.6% |
 | [alloc_short_lived_linked](benchmarks/alloc_short_lived_linked.md) | 5.39x |  |
 | [alloc_short_lived_simple](benchmarks/alloc_short_lived_simple.md) | 5.31x |  |
 | [nested_func](benchmarks/nested_func.md) | 5.13x |  |
@@ -62,7 +62,7 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [matrix_multiply](benchmarks/matrix_multiply.md) | 2.88x |  |
 | [bytes_concat](benchmarks/bytes_concat.md) | 2.79x |  |
 | [encode_decode](benchmarks/encode_decode.md) | 2.79x |  |
-| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.1% |
+| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.6% |
 | [list_index](benchmarks/list_index.md) | 2.71x |  |
 | [str_slicing](benchmarks/str_slicing.md) | 2.71x |  |
 | [tuple_slicing](benchmarks/tuple_slicing.md) | 2.69x |  |
