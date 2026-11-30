@@ -13,4 +13,4 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [deltablue](benchmarks/deltablue.md) | 7.87x |  |
 | [bm_float](benchmarks/bm_float.md) | 7.72x |  |
 | [binary_trees](benchmarks/binary_trees.md) | 6.37x |  |
-| [nqueens](benchmarks/nqueens.md) | 2.24x | +5.5% |
+| [nqueens](benchmarks/nqueens.md) | 2.24x | +5.4% |
