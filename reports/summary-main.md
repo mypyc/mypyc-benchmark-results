@@ -9,8 +9,8 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [richards](benchmarks/richards.md) | 22.54x |  |
 | [spectral_norm](benchmarks/spectral_norm.md) | 12.93x |  |
 | [hexiom](benchmarks/hexiom.md) | 10.38x |  |
-| [raytrace](benchmarks/raytrace.md) | 9.40x |  |
-| [deltablue](benchmarks/deltablue.md) | 7.85x |  |
-| [bm_float](benchmarks/bm_float.md) | 7.76x |  |
+| [raytrace](benchmarks/raytrace.md) | 9.39x |  |
+| [deltablue](benchmarks/deltablue.md) | 7.87x |  |
+| [bm_float](benchmarks/bm_float.md) | 7.74x |  |
 | [binary_trees](benchmarks/binary_trees.md) | 6.37x |  |
-| [nqueens](benchmarks/nqueens.md) | 2.18x |  |
+| [nqueens](benchmarks/nqueens.md) | 2.21x | +4.0% |
