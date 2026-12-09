@@ -31,13 +31,13 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [ord_builtin](benchmarks/ord_builtin.md) | 7.33x |  |
 | [nested_func_escape](benchmarks/nested_func_escape.md) | 6.70x |  |
 | [list_for_reversed](benchmarks/list_for_reversed.md) | 6.56x |  |
-| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.24x | +20.1% |
+| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.24x | +19.8% |
 | [generators](benchmarks/generators.md) | 6.11x | +22.4% |
 | [multiple_assignment](benchmarks/multiple_assignment.md) | 6.05x |  |
 | [alloc_long_lived_simple](benchmarks/alloc_long_lived_simple.md) | 5.91x |  |
 | [unpack_namedtuple](benchmarks/unpack_namedtuple.md) | 5.83x |  |
 | [get_namedtuple_item](benchmarks/get_namedtuple_item.md) | 5.74x |  |
-| [bytes_searching](benchmarks/bytes_searching.md) | 5.54x | +390.3% |
+| [bytes_searching](benchmarks/bytes_searching.md) | 5.54x | +390.2% |
 | [alloc_short_lived_simple](benchmarks/alloc_short_lived_simple.md) | 5.37x |  |
 | [alloc_short_lived_linked](benchmarks/alloc_short_lived_linked.md) | 5.37x |  |
 | [nested_func](benchmarks/nested_func.md) | 5.12x |  |
@@ -56,13 +56,13 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [dict_to_list](benchmarks/dict_to_list.md) | 3.16x |  |
 | [bytes_format](benchmarks/bytes_format.md) | 3.10x |  |
 | [bytes_call](benchmarks/bytes_call.md) | 3.09x |  |
-| [str_searching](benchmarks/str_searching.md) | 3.07x | +45.0% |
+| [str_searching](benchmarks/str_searching.md) | 3.07x | +44.9% |
 | [set_literal_iteration](benchmarks/set_literal_iteration.md) | 2.97x |  |
 | [list_append_small](benchmarks/list_append_small.md) | 2.91x |  |
 | [matrix_multiply](benchmarks/matrix_multiply.md) | 2.90x |  |
 | [bytes_concat](benchmarks/bytes_concat.md) | 2.79x |  |
 | [encode_decode](benchmarks/encode_decode.md) | 2.79x |  |
-| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.7% |
+| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.3% |
 | [list_index](benchmarks/list_index.md) | 2.71x |  |
 | [str_slicing](benchmarks/str_slicing.md) | 2.71x |  |
 | [tuple_slicing](benchmarks/tuple_slicing.md) | 2.69x |  |
@@ -70,7 +70,7 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [list_slicing](benchmarks/list_slicing.md) | 2.54x |  |
 | [str_methods](benchmarks/str_methods.md) | 2.53x |  |
 | [dict_call_generator](benchmarks/dict_call_generator.md) | 2.42x |  |
-| [dict_set_default](benchmarks/dict_set_default.md) | 2.36x | +33.6% |
+| [dict_set_default](benchmarks/dict_set_default.md) | 2.36x | +33.5% |
 | [list_append_large](benchmarks/list_append_large.md) | 2.15x |  |
 | [list_copy](benchmarks/list_copy.md) | 2.13x |  |
 | [bytes_methods](benchmarks/bytes_methods.md) | 2.12x |  |
