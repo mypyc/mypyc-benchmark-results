@@ -4,7 +4,8 @@
 
 | Date | Performance | Change | Mypy commit |
 | --- | :---: | :---: | --- |
-| **2026-12-10** | **9.40x** |  | [45a4fffaa770](https://github.com/python/mypy/commit/45a4fffaa770d0b81f730ab2ef223d5f291f7f45) |
+| **2026-12-11** | **9.47x** |  | [f959c661e78f](https://github.com/python/mypy/commit/f959c661e78f3c8eb72b309f280d651e19c4938f) |
+| 2026-12-10 | 9.40x |  | [45a4fffaa770](https://github.com/python/mypy/commit/45a4fffaa770d0b81f730ab2ef223d5f291f7f45) |
 | 2026-12-07 | 9.40x |  | [3639a300abd2](https://github.com/python/mypy/commit/3639a300abd266c110c73966c45c5ea582de587b) |
 | 2026-12-07 | 9.40x |  | [e941b3c3cead](https://github.com/python/mypy/commit/e941b3c3ceadfcd68fc09a9306e362f1705c1a31) |
 | 2026-12-04 | 9.40x |  | [c80b4b8fd458](https://github.com/python/mypy/commit/c80b4b8fd45817a5eda7c8be9fef9e6d5dcc6b11) |
