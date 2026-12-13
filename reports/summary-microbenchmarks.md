@@ -25,19 +25,19 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [alloc_long_lived_linked](benchmarks/alloc_long_lived_linked.md) | 11.44x |  |
 | [tuple_from_iterable](benchmarks/tuple_from_iterable.md) | 11.21x |  |
 | [int_list](benchmarks/int_list.md) | 10.50x |  |
-| [sieve](benchmarks/sieve.md) | 9.01x | -28.3% |
+| [sieve](benchmarks/sieve.md) | 9.01x | -28.1% |
 | [min_max_pair](benchmarks/min_max_pair.md) | 8.33x |  |
 | [enums](benchmarks/enums.md) | 7.59x |  |
 | [ord_builtin](benchmarks/ord_builtin.md) | 7.33x |  |
 | [nested_func_escape](benchmarks/nested_func_escape.md) | 6.70x |  |
 | [list_for_reversed](benchmarks/list_for_reversed.md) | 6.56x |  |
-| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.19x | +19.9% |
-| [generators](benchmarks/generators.md) | 6.10x | +22.1% |
+| [bytes_normalize](benchmarks/bytes_normalize.md) | 6.19x | +19.0% |
+| [generators](benchmarks/generators.md) | 6.10x | +22.2% |
 | [multiple_assignment](benchmarks/multiple_assignment.md) | 6.05x |  |
 | [alloc_long_lived_simple](benchmarks/alloc_long_lived_simple.md) | 5.90x |  |
 | [unpack_namedtuple](benchmarks/unpack_namedtuple.md) | 5.83x |  |
 | [get_namedtuple_item](benchmarks/get_namedtuple_item.md) | 5.74x |  |
-| [bytes_searching](benchmarks/bytes_searching.md) | 5.53x | +390.6% |
+| [bytes_searching](benchmarks/bytes_searching.md) | 5.53x | +390.1% |
 | [alloc_short_lived_linked](benchmarks/alloc_short_lived_linked.md) | 5.37x |  |
 | [alloc_short_lived_simple](benchmarks/alloc_short_lived_simple.md) | 5.37x |  |
 | [nested_func](benchmarks/nested_func.md) | 5.13x |  |
@@ -56,13 +56,13 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 | [dict_to_list](benchmarks/dict_to_list.md) | 3.16x |  |
 | [bytes_format](benchmarks/bytes_format.md) | 3.10x |  |
 | [bytes_call](benchmarks/bytes_call.md) | 3.07x |  |
-| [str_searching](benchmarks/str_searching.md) | 3.07x | +45.1% |
+| [str_searching](benchmarks/str_searching.md) | 3.07x | +45.0% |
 | [set_literal_iteration](benchmarks/set_literal_iteration.md) | 2.97x |  |
 | [list_append_small](benchmarks/list_append_small.md) | 2.91x |  |
 | [matrix_multiply](benchmarks/matrix_multiply.md) | 2.90x |  |
 | [bytes_concat](benchmarks/bytes_concat.md) | 2.79x |  |
 | [encode_decode](benchmarks/encode_decode.md) | 2.79x |  |
-| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.7% |
+| [call_type_from_interpreted](benchmarks/call_type_from_interpreted.md) | 2.75x | +177.8% |
 | [str_slicing](benchmarks/str_slicing.md) | 2.71x |  |
 | [list_index](benchmarks/list_index.md) | 2.71x |  |
 | [tuple_slicing](benchmarks/tuple_slicing.md) | 2.69x |  |
