@@ -4,7 +4,10 @@
 
 | Date | Performance | Change | Mypy commit |
 | --- | :---: | :---: | --- |
-| **2026-12-15** | **6.38s** |  | [fb1d48ca7fe3](https://github.com/python/mypy/commit/fb1d48ca7fe3599bc041aaffc59932ab4aea88a6) |
+| **2026-12-18** | **6.40s** |  | [23ad2a57c20e](https://github.com/python/mypy/commit/23ad2a57c20ea3b8965db6b9e16c27d06541ea10) |
+| 2026-12-18 | 6.42s |  | [80c17a3fe08e](https://github.com/python/mypy/commit/80c17a3fe08e37b10c58af9d124b7f9885ec572c) |
+| 2026-12-18 | 6.40s |  | [2b76a344f44c](https://github.com/python/mypy/commit/2b76a344f44c0c334b4023317d121fc19fe9ef2c) |
+| 2026-12-15 | 6.38s |  | [fb1d48ca7fe3](https://github.com/python/mypy/commit/fb1d48ca7fe3599bc041aaffc59932ab4aea88a6) |
 | 2026-12-15 | 6.37s |  | [89e6c025dee9](https://github.com/python/mypy/commit/89e6c025dee96fc8102fd0783474f33566f9bff4) |
 | 2026-12-14 | 6.38s |  | [1f882d03ebc7](https://github.com/python/mypy/commit/1f882d03ebc7866265cd8ff2b4a30d0c7cc81543) |
 | 2026-12-14 | 6.38s |  | [d88c4373f238](https://github.com/python/mypy/commit/d88c4373f238d7fdf2b11223bc804e2b1d5523d1) |
