@@ -7,7 +7,10 @@ A change of less than **15.0%** is considered insignificant.
 
 | Date | Performance | Change | Mypy commit |
 | --- | :---: | :---: | --- |
-| **2026-12-20** | **15.79x** |  | [98e4441b7fe0](https://github.com/python/mypy/commit/98e4441b7fe0821c4e102cd334b93e743b79acfb) |
+| **2026-12-21** | **15.79x** |  | [17e20772a221](https://github.com/python/mypy/commit/17e20772a221097ec8b57846f45d3ab45a2bc04f) |
+| 2026-12-21 | 15.79x |  | [451ef657df4a](https://github.com/python/mypy/commit/451ef657df4a2c9450f8ba90e563bade55446a5e) |
+| 2026-12-21 | 15.80x |  | [8aa58b894fe5](https://github.com/python/mypy/commit/8aa58b894fe520b0afda163a1591569a1f4386e9) |
+| 2026-12-20 | 15.79x |  | [98e4441b7fe0](https://github.com/python/mypy/commit/98e4441b7fe0821c4e102cd334b93e743b79acfb) |
 | 2026-12-20 | 15.79x |  | [6727d0e602e7](https://github.com/python/mypy/commit/6727d0e602e7dffe4f712968b9418333f222dbfc) |
 | 2026-12-20 | 15.80x |  | [4b47364cd350](https://github.com/python/mypy/commit/4b47364cd3505978798b0abb5cf61e44527451b3) |
 | 2026-12-20 | 15.79x |  | [fb6c43added8](https://github.com/python/mypy/commit/fb6c43added8153a9ba0a805548357adf72762fa) |
