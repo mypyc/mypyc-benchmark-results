@@ -6,11 +6,11 @@ Environment: CPython 3.13.1, Ubuntu 24.04.1 LTS and Intel Core i5-1145G7 (64-bit
 
 | Benchmark | Current perf | Change in 3 months |
 | --- | :---: | :---: |
-| [richards](benchmarks/richards.md) | 22.54x |  |
+| [richards](benchmarks/richards.md) | 22.53x |  |
 | [spectral_norm](benchmarks/spectral_norm.md) | 12.93x |  |
 | [hexiom](benchmarks/hexiom.md) | 10.38x |  |
 | [raytrace](benchmarks/raytrace.md) | 9.47x |  |
-| [deltablue](benchmarks/deltablue.md) | 7.87x |  |
-| [bm_float](benchmarks/bm_float.md) | 7.73x |  |
-| [binary_trees](benchmarks/binary_trees.md) | 6.36x |  |
-| [nqueens](benchmarks/nqueens.md) | 2.19x | -9.3% |
+| [deltablue](benchmarks/deltablue.md) | 7.92x |  |
+| [bm_float](benchmarks/bm_float.md) | 7.74x |  |
+| [binary_trees](benchmarks/binary_trees.md) | 6.37x |  |
+| [nqueens](benchmarks/nqueens.md) | 2.15x | -10.9% |
