@@ -7,7 +7,17 @@ A change of less than **15.0%** is considered insignificant.
 
 | Date | Performance | Change | Mypy commit |
 | --- | :---: | :---: | --- |
-| **2026-12-28** | **3.28x** |  | [557171cc82f6](https://github.com/python/mypy/commit/557171cc82f67a3c6d4d4ebecfbdc74ff9122f34) |
+| **2027-01-01** | **3.28x** |  | [cc49bfe06df7](https://github.com/python/mypy/commit/cc49bfe06df75fbc060d5557372f5aa4ef56befa) |
+| 2026-12-31 | 3.28x |  | [c678b4edf3c7](https://github.com/python/mypy/commit/c678b4edf3c7b9c1bb1facc0811709b91af6a362) |
+| 2026-12-31 | 3.28x |  | [255df56bf09f](https://github.com/python/mypy/commit/255df56bf09f71e44b959b0c75ce33deb92dfc6c) |
+| 2026-12-31 | 3.28x |  | [01be70e65c09](https://github.com/python/mypy/commit/01be70e65c090a4943319094d5266d6ecd6580d6) |
+| 2026-12-31 | 3.28x |  | [398d505bf03c](https://github.com/python/mypy/commit/398d505bf03c7f30a27256bf7acbc8ea6e01c9e2) |
+| 2026-12-31 | 3.28x |  | [5ce845592f17](https://github.com/python/mypy/commit/5ce845592f1707fbd58cab597354953b8dcf70f7) |
+| 2026-12-31 | 3.28x |  | [a62d3d122e3a](https://github.com/python/mypy/commit/a62d3d122e3a6ebf67e92e44240ee13a8c1207ac) |
+| 2026-12-31 | 3.28x |  | [d345cb8d6688](https://github.com/python/mypy/commit/d345cb8d668815c031a166fda730f9e8c518c114) |
+| 2026-12-31 | 3.28x |  | [5e2015e058d6](https://github.com/python/mypy/commit/5e2015e058d6f1c7936f0e771cd04167b66a7c91) |
+| 2026-12-31 | 3.28x |  | [6c2d917c26f1](https://github.com/python/mypy/commit/6c2d917c26f12492330b2cb8461d897682bfaf14) |
+| 2026-12-28 | 3.28x |  | [557171cc82f6](https://github.com/python/mypy/commit/557171cc82f67a3c6d4d4ebecfbdc74ff9122f34) |
 | 2026-12-28 | 3.28x |  | [4ad43080dd6c](https://github.com/python/mypy/commit/4ad43080dd6c21d9273d3658adbbfedb3d4b4f13) |
 | 2026-12-28 | 3.28x |  | [31f8f2750431](https://github.com/python/mypy/commit/31f8f27504312ae425cb0e486b2cebf6e2727e48) |
 | 2026-12-28 | 3.28x |  | [9ff4089ae6a3](https://github.com/python/mypy/commit/9ff4089ae6a397ed9f87d06a7f0352ccaf6aa4ed) |
